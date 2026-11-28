@@ -37,6 +37,10 @@ npm run build
 npm run preview
 ```
 
+The GitHub Pages deployment workflow publishes `main` to
+https://rajlivee.github.io/org-chart-succession/ after Pages is enabled for the repository
+with **Settings → Pages → Build and deployment → GitHub Actions**.
+
 Run the configured linter with `npm run lint`.
 
 ## Project layout
