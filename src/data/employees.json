@@ -1,0 +1,22 @@
+{
+  "employees": [
+    { "id": "E001", "name": "Olivia Rhye", "title": "Chief Executive Officer", "department": "Executive", "managerId": null, "experienceYears": 18, "performanceScore": 4.9, "tenureYears": 8, "skills": ["strategy", "leadership"], "isLeadershipRole": true },
+    { "id": "E002", "name": "Phoenix Baker", "title": "VP of Product", "department": "Product", "managerId": "E001", "experienceYears": 12, "performanceScore": 4.7, "tenureYears": 6, "skills": ["roadmaps", "product strategy"], "isLeadershipRole": true },
+    { "id": "E003", "name": "Lana Steiner", "title": "VP of Engineering", "department": "Engineering", "managerId": "E001", "experienceYears": 14, "performanceScore": 4.8, "tenureYears": 7, "skills": ["architecture", "planning"], "isLeadershipRole": true },
+    { "id": "E004", "name": "Demi Wilkinson", "title": "VP of Finance", "department": "Finance", "managerId": "E001", "experienceYears": 16, "performanceScore": 4.6, "tenureYears": 9, "skills": ["finance", "governance"], "isLeadershipRole": true },
+    { "id": "E005", "name": "Candice Wu", "title": "Head of Design", "department": "Design", "managerId": "E002", "experienceYears": 9, "performanceScore": 4.5, "tenureYears": 4, "skills": ["UX", "design systems"], "isLeadershipRole": true },
+    { "id": "E006", "name": "Natali Craig", "title": "Product Manager", "department": "Product", "managerId": "E002", "experienceYears": 7, "performanceScore": 4.4, "tenureYears": 3, "skills": ["discovery", "analytics"], "isLeadershipRole": false },
+    { "id": "E007", "name": "Orlando Diggs", "title": "Engineering Manager", "department": "Engineering", "managerId": "E003", "experienceYears": 11, "performanceScore": 4.8, "tenureYears": 5, "skills": ["planning", "architecture"], "isLeadershipRole": true },
+    { "id": "E008", "name": "Andi Lane", "title": "Senior Engineer", "department": "Engineering", "managerId": "E003", "experienceYears": 8, "performanceScore": 4.6, "tenureYears": 4, "skills": ["React", "JavaScript"], "isLeadershipRole": false },
+    { "id": "E009", "name": "Drew Cano", "title": "Staff Engineer", "department": "Engineering", "managerId": "E007", "experienceYears": 10, "performanceScore": 4.9, "tenureYears": 6, "skills": ["architecture", "mentoring"], "isLeadershipRole": false },
+    { "id": "E010", "name": "Kate Morrison", "title": "Financial Controller", "department": "Finance", "managerId": "E004", "experienceYears": 13, "performanceScore": 4.7, "tenureYears": 7, "skills": ["forecasting", "controls"], "isLeadershipRole": true },
+    { "id": "E011", "name": "Sienna Hewitt", "title": "Senior Accountant", "department": "Finance", "managerId": "E004", "experienceYears": 6, "performanceScore": 4.3, "tenureYears": 3, "skills": ["accounting", "reporting"], "isLeadershipRole": false },
+    { "id": "E012", "name": "Alexandra Williams", "title": "Product Designer", "department": "Design", "managerId": "E005", "experienceYears": 5, "performanceScore": 4.5, "tenureYears": 2, "skills": ["UX", "research"], "isLeadershipRole": false }
+  ],
+  "roles": [
+    { "id": "R001", "title": "VP of Engineering", "incumbentId": "E003" },
+    { "id": "R002", "title": "Engineering Manager", "incumbentId": "E007" },
+    { "id": "R003", "title": "VP of Product", "incumbentId": "E002" },
+    { "id": "R004", "title": "VP of Finance", "incumbentId": "E004" }
+  ]
+}
